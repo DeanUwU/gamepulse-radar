@@ -1,11 +1,11 @@
 {
-  "source_revision": "2026-12-07T124008_0800-6a71f976",
-  "prepared_at": "2026-12-07T12:41:20+08:00",
+  "source_revision": "2026-12-07T154320_0800-1b897f50",
+  "prepared_at": "2026-12-07T15:44:33+08:00",
   "files": {
-    "index.html": "babc52e3bcaaea0c6354e8e31cfb2da8e0e95678caecfc1207ad17f302b262de",
+    "index.html": "c5f458cf37921a26680eccd84bb8e957fc6e8eed3ed9a75d0ae37fc00296e823",
     "campaigns.html": "03fb57e7ee4696c95489fe2eacccc5241c1184682274a1b11ff448c77e79a0ee",
     "history.html": "15e194960afcba023c49ce58b5baf42b8b22b174f4d0d8b2a63b690ef5309a17",
-    "wordcloud.html": "61f5ada040b593609791cc11bd0f3ebac357aec9de2c7682fb871e607dbd710e",
+    "wordcloud.html": "2f3db9d98252b01095714dea8a15f01ead5e454bf4a42a95ea1159054952e7db",
     "weekly.html": "9d66a7541f713a5c0b4c32835699ad04e4bcc17978aa3b0edae8536321e2f811",
     "style.css": "e56cf3037b52479565dcddae11b61cab7c6a4a68255c889760bf8d5391482681",
     "wordcloud2.js": "32a3aa25cf83e6d84bd702c90004d27b53d09f202579113cf3de2e1cc8ff5856",
